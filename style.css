@@ -1,0 +1,37 @@
+.calculator{
+    border: 2px solid rgb(82, 80, 80);
+    border-radius: 5px;
+    width: 250px;
+    background-color: black;
+    color: aliceblue;
+}
+#display{
+    background-color: grey;
+    border: none;
+    font-size: 20px;
+    box-sizing: border-box;
+    border-radius: 5px;
+    border: 2px solid grey;
+    margin: 10px ;
+    margin-left: 5px;
+    margin-right: 5px;
+    width: 95%;
+    color: aliceblue;
+}
+.button-container {
+   display:flex;
+   align-items: center;
+   justify-content: center;
+   margin: 10px;
+   flex-wrap: wrap;
+}
+.button{
+    width:50px;
+    height:50px;
+    margin:10px;
+    background-color: bisque;
+
+}
+#name {
+ margin:25px;
+}
